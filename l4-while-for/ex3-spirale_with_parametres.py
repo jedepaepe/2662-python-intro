@@ -1,4 +1,5 @@
 import turtle
+
 speed = int(input("Vitesse de réalisation du dessin : "))
 nombre_side = int(input("Nombre de côtés : "))
 scale = int(input("Echelle des côtés : "))
