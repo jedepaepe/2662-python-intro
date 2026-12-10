@@ -1,12 +1,8 @@
-panier = []
+temperatures = [18, 22, 14, 25, 19, 12, 28]
 
-for i in range(0, 3):
-    article = input("Choisissez un article : ")
-    panier.append(article)
-
-print("Premier panier :", panier)
-    
-panier.pop()
-print("Le client a supprimé le dernier article")
-
-print("Second panier :", panier)
+count = 0
+for t in temperatures:
+    if t > 20:
+        print("{t}°C est une journée chaude")
+        count += 1
+print(f"{count} journées de plus de 20°C")
